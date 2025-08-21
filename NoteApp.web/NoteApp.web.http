@@ -1,0 +1,23 @@
+@NoteApp.web_HostAddress = http://localhost:5146
+
+GET {{NoteApp.web_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+# Get all notes
+GET {{NoteApp.web_HostAddress}}/notes
+Accept: application/json
+
+###
+# Create a new note
+POST {{NoteApp.web_HostAddress}}/notes
+Accept: application/json
+Content-Type: application/json
+
+{
+  "id": 100,
+  "text": "5 Note"
+}
+
+###
